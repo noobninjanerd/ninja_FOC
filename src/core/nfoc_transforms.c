@@ -1,6 +1,7 @@
 #include "nfoc/nfoc_transforms.h"
 
 #include <math.h>
+#include <stddef.h>
 
 #define INV_SQRT3	(0.57735026918962576450f)
 #define SQRT3_OVER2	(0.86602540378443864676f)
