@@ -9,6 +9,9 @@ typedef struct
     nfoc_real_t cos_theta;
 } nfoc_trig_t;
 
+// Angle Wrap and sin/cos helpers
+nfoc_status_t nfoc_wrap_angle_pi(nfoc_real_t angle_rad, nfoc_real_t *wrapped_rad);
+nfoc_status_t nfoc_trig_from_angle(nfoc_real_t angle_rad, nfoc_trig_t *trig);
 
 nfoc_status_t nfoc_clarke_fwd(const nfoc_abc_t *in, nfoc_al_be_t *out);
 nfoc_status_t nfoc_clarke_inv(const nfoc_al_be_t *in, nfoc_abc_t *out);
