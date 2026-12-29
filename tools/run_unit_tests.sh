@@ -27,3 +27,7 @@ compile_and_run "test_transforms" \
 compile_and_run "test_control" \
 	"${ROOT_DIR}/src/core/nfoc_control.c"\
 	"${ROOT_DIR}/tests/unit/test_control.c"
+
+compile_and_run "test_saturation"\
+	"${ROOT_DIR}/src/core/nfoc_saturation.c" \
+	"${ROOT_DIR}/tests/unit/test_saturation.c"
