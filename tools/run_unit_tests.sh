@@ -23,3 +23,7 @@ compile_and_run() {
 compile_and_run "test_transforms" \
 	"${ROOT_DIR}/src/core/nfoc_transforms.c" \
 	"${ROOT_DIR}/tests/unit/test_transforms.c"
+
+compile_and_run "test_control" \
+	"${ROOT_DIR}/src/core/nfoc_control.c"\
+	"${ROOT_DIR}/tests/unit/test_control.c"
