@@ -1,3 +1,0 @@
-1. round-trip park tests don't catch sign flips on theta or sin_theta (incorrect motor spinning direction could slip through)
-2. nfoc_clarke_fwd doesnt check whether a + b + c is within KCL tolerance (so it won't flag a dead/open phase on its own)
-3. not using Q-format yet
