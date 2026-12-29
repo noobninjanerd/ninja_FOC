@@ -43,6 +43,16 @@ nfoc_status_t nfoc_limit_voltage_circle(const nfoc_vcircle_config_t *cfg, nfoc_d
 
 	norm = nfoc_hypot2_safe(in_dq.d, in_dq.q);
 
+	if (cfg->v_max == 0.0f)
+	{
+		out_dq->d = 0.0f;
+		out_dq->q = 0.0f;
+
+		if (was_limited != NULL) *was_limited = (norm > 0.0f);
+
+		return NFOC_OK;
+	}
+
 	if (norm > cfg->v_max)
 	{
 		const nfoc_real_t scale_factor = (norm > 0.0f) ? (cfg->v_max / norm) : 0.0f;
