@@ -48,6 +48,7 @@ nfoc_status_t nfoc_limit_voltage_circle(const nfoc_vcircle_config_t *cfg, nfoc_d
 		out_dq->d = 0.0f;
 		out_dq->q = 0.0f;
 
+		// if input norm = 0.0f, vector is alr at origin thus no magnitude clipping occurs
 		if (was_limited != NULL) *was_limited = (norm > 0.0f);
 
 		return NFOC_OK;

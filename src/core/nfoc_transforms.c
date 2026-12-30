@@ -1,14 +1,8 @@
 #include "nfoc/nfoc_transforms.h"
+#include "nfoc/nfoc_constants.h"
 
 #include <math.h>
 #include <stddef.h>
-
-#define NFOC_INV_SQRT3		(0.57735026918962576450f)
-#define NFOC_SQRT3_OVER2	(0.86602540378443864676f)
-#define NFOC_TWO_THIRDS		(0.66666666666666666667f)
-
-#define NFOC_PI		(3.14159265358979323846f)
-#define NFOC_TWO_PI	(6.28318530717958647692f)
 
 static bool nfoc_is_finite_real(nfoc_real_t x)
 {
